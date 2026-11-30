@@ -34,7 +34,7 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://mental-health-4-1akm.onrender.com"],
+    allow_origins=["https://mentalhealth-a0pr.onrender.com"]
     allow_methods=["*"],
     allow_headers=["*"],
 )
