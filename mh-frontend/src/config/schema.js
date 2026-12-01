@@ -9,7 +9,7 @@ export const FIELDS = [
   { name: 'Most_Used_Platform', label: 'Most used platform', type: 'select',
     options: ['Facebook', 'LinkedIn', 'Instagram', 'Snapchat', 'Twitter', 'YouTube', 'TikTok', 'LINE', 'KakaoTalk', 'VKontakte', 'WhatsApp', 'WeChat'], group: 'Social media usage' },
   { name: 'Purpose_Of_Use', label: 'Purpose of use', type: 'select', options: ['Networking', 'Education', 'Entertainment', 'News'], group: 'Social media usage' },
-  { name: 'Avg_Daily_Usage_Hours', label: 'Avg. daily usage', type: 'number', min: 6, max: 24, step: 0.1, unit: 'hours', group: 'Social media usage' },
+  { name: 'Avg_Daily_Usage_Hours', label: 'Avg. daily usage', type: 'number', min: 0, max: 24, step: 0.1, unit: 'hours', group: 'Social media usage' },
   { name: 'Daily_Unlocks', label: 'Daily phone unlocks', type: 'number', int: true, min: 0, step: 1, unit: 'unlocks', group: 'Social media usage' },
   { name: 'Study_Hours', label: 'Study hours', type: 'number', min: 0, max: 24, step: 0.1, unit: 'hours', group: 'Lifestyle' },
   { name: 'Physical_Activity_Hours', label: 'Physical activity', type: 'number', min: 0, max: 24, step: 0.1, unit: 'hours', group: 'Lifestyle' },
