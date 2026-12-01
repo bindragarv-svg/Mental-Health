@@ -18,7 +18,7 @@ class Mental(BaseModel):
     Academic_Level:str = Literal['Undergraduate', 'Graduate', 'High School']
     Most_Used_Platform:str= Literal[ 'Facebook',  'LinkedIn', 'Instagram',  'Snapchat',   'Twitter',   'YouTube','TikTok',      'LINE', 'KakaoTalk', 'VKontakte',  'WhatsApp',    'WeChat']
     Purpose_Of_Use:str = Literal['Networking', 'Education', 'Entertainment', 'News']
-    Avg_Daily_Usage_Hours:float = Field(...,ge=6,le=24)
+    Avg_Daily_Usage_Hours:float = Field(...,ge=0,le=24)
     Daily_Unlocks:int = Field(...,ge=0)
     Study_Hours:float = Field(...,ge=0,le=24)
     Physical_Activity_Hours:float=Field(...,ge=0,le=24)
